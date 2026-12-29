@@ -1,0 +1,16 @@
+body{font-family:Arial,Helvetica,sans-serif;color:#111;margin:0;padding:18px;font-size:13px}
+.r-head{display:flex;gap:14px;align-items:center;border-bottom:2px solid #0b1d3a;padding-bottom:8px;margin-bottom:10px}
+.r-head h1{font-size:17px;margin:0;color:#0b1d3a}.r-head p{margin:2px 0;font-size:12px}
+h2{text-align:center;margin:10px 0;font-size:16px;letter-spacing:.08em}
+.receipt{border:2px solid #0b1d3a;padding:18px;max-width:700px;margin:0 auto}
+.r-meta,.r-body{width:100%;border-collapse:collapse;margin:8px 0}
+.r-meta td{padding:4px 0}.right{text-align:right}
+.r-body td{border:1px solid #999;padding:8px 10px}.r-body td:first-child{width:36%;background:#f2f5fb;font-weight:bold}
+.r-sign{display:flex;justify-content:space-between;margin-top:46px}
+.r-foot{text-align:center;color:#555;font-size:11px;margin-top:14px}
+.rep table{width:100%;border-collapse:collapse;font-size:12px}
+.rep th{background:#e6ecf8;text-align:left}.rep th,.rep td{border:1px solid #999;padding:5px 7px}
+@page{margin:12mm}
+.poster{text-align:center;border:3px solid #0b1d3a;padding:26px;max-width:620px;margin:0 auto}
+.poster h1{font-size:20px;margin:0 0 4px;color:#0b1d3a}.poster h2{font-size:30px;letter-spacing:.12em;margin:18px 0 8px}
+.poster img{width:340px;max-width:100%}.poster .big{font-size:24px;font-weight:bold;margin:8px 0}.poster .small{font-size:13px;color:#444}
